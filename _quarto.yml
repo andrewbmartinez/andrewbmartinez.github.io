@@ -1,0 +1,49 @@
+project:
+  type: website
+
+website:
+  title: "Andrew B. Martinez"
+  site-url: https://andrewbmartinez.github.io
+  search: true
+  navbar:
+    left:
+      - text: "CV"
+        href: cv.qmd
+      - text: "Research"
+        menu:
+          - text: "Publications"
+            href: research/publications.qmd
+          - text: "Working Papers"
+            href: research/working-papers.qmd
+          - text: "Chapters"
+            href: research/chapters.qmd
+          - text: "Reports"
+            href: research/reports.qmd
+          - text: "Theses"
+            href: research/theses.qmd
+          - text: "---"
+          - text: "Damage Prediction Tool"
+            href: current-research/damage-prediction-tool/index.qmd
+      - text: "Teaching"
+        href: teaching.qmd
+    right:
+      - icon: github
+        href: https://github.com/andrewbmartinez
+        aria-label: GitHub
+  page-footer:
+    left: "© Andrew B. Martinez"
+    right: ""
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    link-external-newwindow: true
+    grid:
+      sidebar-width: 150px
+      body-width: 1100px
+      margin-width: 150px
+
+execute:
+  freeze: auto

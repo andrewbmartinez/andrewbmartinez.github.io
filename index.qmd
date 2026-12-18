@@ -1,0 +1,8 @@
+---
+pagetitle: "Andrew B. Martinez"
+toc: false
+---
+
+<div style="text-align: center; margin-top: 2rem;">
+  <img src="assets/headshot.png" alt="Andrew B. Martinez" style="width: 35em; max-width: 100%; height: auto;">
+</div>

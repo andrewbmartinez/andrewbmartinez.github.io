@@ -1,0 +1,6 @@
+---
+page-layout: full
+toc: false
+---
+
+<iframe src="assets/pdf/Martinez_CV.pdf" style="width: 100%; height: 85vh; border: none;"></iframe>
